@@ -1,0 +1,8 @@
+.side-bar{
+    background-color: red;
+    height: 100 vh;
+    width: 30%;
+}
+img{
+    float: left;
+}
